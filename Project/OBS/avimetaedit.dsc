@@ -7,6 +7,4 @@ Maintainer: Jerome Martinez <info@mediaarea.net>
 Homepage: http://mediaarea.net
 Standards-Version: 3.7.3
 Build-Depends: debhelper (>= 5), tofrodos, qtbase5-dev, qt5-default, zlib1g-dev, pkg-config, automake, autoconf, libtool
-Files:
- 00000000000000000000000000000000 000000 avimetaedit_1.0.1.orig.tar.xz
- 00000000000000000000000000000000 000000 avimetaedit_1.0.1-1.debian.tar.xz
+DEBTRANSFORM-TAR: avimetaedit_1.0.1.tar.xz
