@@ -14,7 +14,7 @@ Group:			Productivity/Multimedia/Other
 License:		CC0-1.0+
 URL:			http://mediaarea.net
 Packager:		Jerome Martinez <info@mediaarea.net>
-Source0:		avimetaedit_%{version}-1.tar.gz
+Source0:		avimetaedit_%{version}.tar.xz
 Prefix:		%{_prefix}
 BuildRoot:		%{_tmppath}/%{name}-%{version}-%{release}-root
 BuildRequires:	dos2unix
@@ -190,6 +190,4 @@ popd
 %endif
 
 %changelog
-* Wed Jan 01 2014 MediaArea.net SARL <info@mediaarea.net> - 1.0.1-0
-- See History.txt for more info and real dates
 
